@@ -354,13 +354,8 @@ Solution:
 - [FastAPI Documentation](https://fastapi.tiangolo.com/)
 - [Gradio Documentation](https://gradio.app/)
 
-## 👤 Author
 
-**Student ID**: 2223 (NPM: 2208107010023)  
-**Course**: NLP Module 12 - Code-Switching Speech-to-Speech  
-**Academic Year**: 2025/2026 Genap  
 
----
 
 **Last Updated**: May 16, 2026  
 **Status**: Phase 1 Complete ✓
