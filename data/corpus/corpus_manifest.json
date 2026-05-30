@@ -1,0 +1,979 @@
+{
+  "2128_audio1": {
+    "audio_file": "2128_audio1.wav",
+    "category": "CS Mostly AR",
+    "reference_transcript": "يَا أَخِي، أُرِيدُ book flight إِلَى Jeddah الأُسْبُوعَ القَادِمَ. هَلْ bisa bantu أَجِدَ أَفْضَلَ schedule وَرِحْلَةً مُبَاشِرَةً؟",
+    "duration_seconds": 8.7,
+    "language_pair": "id-ar",
+    "notes": "Arabic-English-Indonesian code-switching - Travel booking request",
+    "analysis": {
+      "per_word_tags": [
+        {
+          "word": "يَا",
+          "language": "id",
+          "pos": 0
+        },
+        {
+          "word": "أَخِي،",
+          "language": "ar",
+          "pos": 1
+        },
+        {
+          "word": "أُرِيدُ",
+          "language": "ar",
+          "pos": 2
+        },
+        {
+          "word": "book",
+          "language": "id",
+          "pos": 3
+        },
+        {
+          "word": "flight",
+          "language": "id",
+          "pos": 4
+        },
+        {
+          "word": "إِلَى",
+          "language": "ar",
+          "pos": 5
+        },
+        {
+          "word": "Jeddah",
+          "language": "id",
+          "pos": 6
+        },
+        {
+          "word": "الأُسْبُوعَ",
+          "language": "ar",
+          "pos": 7
+        },
+        {
+          "word": "القَادِمَ.",
+          "language": "ar",
+          "pos": 8
+        },
+        {
+          "word": "هَلْ",
+          "language": "ar",
+          "pos": 9
+        },
+        {
+          "word": "bisa",
+          "language": "id",
+          "pos": 10
+        },
+        {
+          "word": "bantu",
+          "language": "id",
+          "pos": 11
+        },
+        {
+          "word": "أَجِدَ",
+          "language": "ar",
+          "pos": 12
+        },
+        {
+          "word": "أَفْضَلَ",
+          "language": "ar",
+          "pos": 13
+        },
+        {
+          "word": "schedule",
+          "language": "id",
+          "pos": 14
+        },
+        {
+          "word": "وَرِحْلَةً",
+          "language": "ar",
+          "pos": 15
+        },
+        {
+          "word": "مُبَاشِرَةً؟",
+          "language": "ar",
+          "pos": 16
+        }
+      ],
+      "code_switches": [
+        {
+          "from": "id",
+          "to": "ar",
+          "at_word_pos": 0,
+          "before": "يَا",
+          "after": "أَخِي،"
+        },
+        {
+          "from": "ar",
+          "to": "id",
+          "at_word_pos": 2,
+          "before": "أُرِيدُ",
+          "after": "book"
+        },
+        {
+          "from": "id",
+          "to": "ar",
+          "at_word_pos": 4,
+          "before": "flight",
+          "after": "إِلَى"
+        },
+        {
+          "from": "ar",
+          "to": "id",
+          "at_word_pos": 5,
+          "before": "إِلَى",
+          "after": "Jeddah"
+        },
+        {
+          "from": "id",
+          "to": "ar",
+          "at_word_pos": 6,
+          "before": "Jeddah",
+          "after": "الأُسْبُوعَ"
+        },
+        {
+          "from": "ar",
+          "to": "id",
+          "at_word_pos": 9,
+          "before": "هَلْ",
+          "after": "bisa"
+        },
+        {
+          "from": "id",
+          "to": "ar",
+          "at_word_pos": 11,
+          "before": "bantu",
+          "after": "أَجِدَ"
+        },
+        {
+          "from": "ar",
+          "to": "id",
+          "at_word_pos": 13,
+          "before": "أَفْضَلَ",
+          "after": "schedule"
+        },
+        {
+          "from": "id",
+          "to": "ar",
+          "at_word_pos": 14,
+          "before": "schedule",
+          "after": "وَرِحْلَةً"
+        }
+      ],
+      "language_dominance": {
+        "id": 0.412,
+        "en": 0.0,
+        "ar": 0.588
+      },
+      "switch_count": 9,
+      "unique_languages": [
+        "ar",
+        "id"
+      ],
+      "complexity_score": 0.529,
+      "word_count": 17,
+      "is_multilingual": true,
+      "cs_category": "Balanced"
+    }
+  },
+  "2128_audio10": {
+    "audio_file": "2128_audio10.wav",
+    "category": "Instruction/Step-Based",
+    "reference_transcript": "Jelaskan step by step cara booking flight ke Jeddah secara online",
+    "duration_seconds": 7.2,
+    "language_pair": "id",
+    "notes": "Step-by-step instructions on flight booking - Indonesian",
+    "analysis": {
+      "per_word_tags": [
+        {
+          "word": "Jelaskan",
+          "language": "id",
+          "pos": 0
+        },
+        {
+          "word": "step",
+          "language": "id",
+          "pos": 1
+        },
+        {
+          "word": "by",
+          "language": "id",
+          "pos": 2
+        },
+        {
+          "word": "step",
+          "language": "id",
+          "pos": 3
+        },
+        {
+          "word": "cara",
+          "language": "id",
+          "pos": 4
+        },
+        {
+          "word": "booking",
+          "language": "id",
+          "pos": 5
+        },
+        {
+          "word": "flight",
+          "language": "id",
+          "pos": 6
+        },
+        {
+          "word": "ke",
+          "language": "id",
+          "pos": 7
+        },
+        {
+          "word": "Jeddah",
+          "language": "id",
+          "pos": 8
+        },
+        {
+          "word": "secara",
+          "language": "id",
+          "pos": 9
+        },
+        {
+          "word": "online",
+          "language": "id",
+          "pos": 10
+        }
+      ],
+      "code_switches": [],
+      "language_dominance": {
+        "id": 1.0,
+        "en": 0.0,
+        "ar": 0.0
+      },
+      "switch_count": 0,
+      "unique_languages": [
+        "id"
+      ],
+      "complexity_score": 0.0,
+      "word_count": 11,
+      "is_multilingual": false,
+      "cs_category": "Mostly ID"
+    }
+  },
+  "2128_audio2": {
+    "audio_file": "2128_audio2.wav",
+    "category": "CS Mostly AR",
+    "reference_transcript": "أُرِيدُ arrange transport مِنْ Jeddah إِلَى Madinah غَدًا",
+    "duration_seconds": 3.9,
+    "language_pair": "id-ar",
+    "notes": "Arabic-English-Indonesian code-switching - Transport arrangement",
+    "analysis": {
+      "per_word_tags": [
+        {
+          "word": "أُرِيدُ",
+          "language": "ar",
+          "pos": 0
+        },
+        {
+          "word": "arrange",
+          "language": "id",
+          "pos": 1
+        },
+        {
+          "word": "transport",
+          "language": "id",
+          "pos": 2
+        },
+        {
+          "word": "مِنْ",
+          "language": "ar",
+          "pos": 3
+        },
+        {
+          "word": "Jeddah",
+          "language": "id",
+          "pos": 4
+        },
+        {
+          "word": "إِلَى",
+          "language": "ar",
+          "pos": 5
+        },
+        {
+          "word": "Madinah",
+          "language": "id",
+          "pos": 6
+        },
+        {
+          "word": "غَدًا",
+          "language": "ar",
+          "pos": 7
+        }
+      ],
+      "code_switches": [
+        {
+          "from": "ar",
+          "to": "id",
+          "at_word_pos": 0,
+          "before": "أُرِيدُ",
+          "after": "arrange"
+        },
+        {
+          "from": "id",
+          "to": "ar",
+          "at_word_pos": 2,
+          "before": "transport",
+          "after": "مِنْ"
+        },
+        {
+          "from": "ar",
+          "to": "id",
+          "at_word_pos": 3,
+          "before": "مِنْ",
+          "after": "Jeddah"
+        },
+        {
+          "from": "id",
+          "to": "ar",
+          "at_word_pos": 4,
+          "before": "Jeddah",
+          "after": "إِلَى"
+        },
+        {
+          "from": "ar",
+          "to": "id",
+          "at_word_pos": 5,
+          "before": "إِلَى",
+          "after": "Madinah"
+        },
+        {
+          "from": "id",
+          "to": "ar",
+          "at_word_pos": 6,
+          "before": "Madinah",
+          "after": "غَدًا"
+        }
+      ],
+      "language_dominance": {
+        "id": 0.5,
+        "en": 0.0,
+        "ar": 0.5
+      },
+      "switch_count": 6,
+      "unique_languages": [
+        "ar",
+        "id"
+      ],
+      "complexity_score": 0.75,
+      "word_count": 8,
+      "is_multilingual": true,
+      "cs_category": "Balanced"
+    }
+  },
+  "2128_audio3": {
+    "audio_file": "2128_audio3.wav",
+    "category": "CS Mostly EN",
+    "reference_transcript": "Can you help aku arrange transport dari Jeddah ke Madinah tomorrow",
+    "duration_seconds": 4.5,
+    "language_pair": "id-en",
+    "notes": "English-Indonesian code-switching - Transport inquiry",
+    "analysis": {
+      "per_word_tags": [
+        {
+          "word": "Can",
+          "language": "en",
+          "pos": 0
+        },
+        {
+          "word": "you",
+          "language": "id",
+          "pos": 1
+        },
+        {
+          "word": "help",
+          "language": "id",
+          "pos": 2
+        },
+        {
+          "word": "aku",
+          "language": "id",
+          "pos": 3
+        },
+        {
+          "word": "arrange",
+          "language": "id",
+          "pos": 4
+        },
+        {
+          "word": "transport",
+          "language": "id",
+          "pos": 5
+        },
+        {
+          "word": "dari",
+          "language": "id",
+          "pos": 6
+        },
+        {
+          "word": "Jeddah",
+          "language": "id",
+          "pos": 7
+        },
+        {
+          "word": "ke",
+          "language": "id",
+          "pos": 8
+        },
+        {
+          "word": "Madinah",
+          "language": "id",
+          "pos": 9
+        },
+        {
+          "word": "tomorrow",
+          "language": "en",
+          "pos": 10
+        }
+      ],
+      "code_switches": [
+        {
+          "from": "en",
+          "to": "id",
+          "at_word_pos": 0,
+          "before": "Can",
+          "after": "you"
+        },
+        {
+          "from": "id",
+          "to": "en",
+          "at_word_pos": 9,
+          "before": "Madinah",
+          "after": "tomorrow"
+        }
+      ],
+      "language_dominance": {
+        "id": 0.818,
+        "en": 0.182,
+        "ar": 0.0
+      },
+      "switch_count": 2,
+      "unique_languages": [
+        "en",
+        "id"
+      ],
+      "complexity_score": 0.182,
+      "word_count": 11,
+      "is_multilingual": true,
+      "cs_category": "Mostly ID"
+    }
+  },
+  "2128_audio4": {
+    "audio_file": "2128_audio4.wav",
+    "category": "CS Mostly EN",
+    "reference_transcript": "Explain step by step cara apply visa Saudi dengan benar",
+    "duration_seconds": 3.7,
+    "language_pair": "id-en",
+    "notes": "English-Indonesian code-switching - Visa application instructions",
+    "analysis": {
+      "per_word_tags": [
+        {
+          "word": "Explain",
+          "language": "id",
+          "pos": 0
+        },
+        {
+          "word": "step",
+          "language": "id",
+          "pos": 1
+        },
+        {
+          "word": "by",
+          "language": "id",
+          "pos": 2
+        },
+        {
+          "word": "step",
+          "language": "id",
+          "pos": 3
+        },
+        {
+          "word": "cara",
+          "language": "id",
+          "pos": 4
+        },
+        {
+          "word": "apply",
+          "language": "en",
+          "pos": 5
+        },
+        {
+          "word": "visa",
+          "language": "id",
+          "pos": 6
+        },
+        {
+          "word": "Saudi",
+          "language": "id",
+          "pos": 7
+        },
+        {
+          "word": "dengan",
+          "language": "id",
+          "pos": 8
+        },
+        {
+          "word": "benar",
+          "language": "id",
+          "pos": 9
+        }
+      ],
+      "code_switches": [
+        {
+          "from": "id",
+          "to": "en",
+          "at_word_pos": 4,
+          "before": "cara",
+          "after": "apply"
+        },
+        {
+          "from": "en",
+          "to": "id",
+          "at_word_pos": 5,
+          "before": "apply",
+          "after": "visa"
+        }
+      ],
+      "language_dominance": {
+        "id": 0.9,
+        "en": 0.1,
+        "ar": 0.0
+      },
+      "switch_count": 2,
+      "unique_languages": [
+        "en",
+        "id"
+      ],
+      "complexity_score": 0.2,
+      "word_count": 10,
+      "is_multilingual": true,
+      "cs_category": "Mostly ID"
+    }
+  },
+  "2128_audio5": {
+    "audio_file": "2128_audio5.wav",
+    "category": "CS Mostly ID",
+    "reference_transcript": "Aku mau book flight ke Jeddah minggu depan, bisa bantu schedule?",
+    "duration_seconds": 4.0,
+    "language_pair": "id-en",
+    "notes": "Indonesian-English code-switching - Flight booking request",
+    "analysis": {
+      "per_word_tags": [
+        {
+          "word": "Aku",
+          "language": "id",
+          "pos": 0
+        },
+        {
+          "word": "mau",
+          "language": "id",
+          "pos": 1
+        },
+        {
+          "word": "book",
+          "language": "id",
+          "pos": 2
+        },
+        {
+          "word": "flight",
+          "language": "en",
+          "pos": 3
+        },
+        {
+          "word": "ke",
+          "language": "id",
+          "pos": 4
+        },
+        {
+          "word": "Jeddah",
+          "language": "id",
+          "pos": 5
+        },
+        {
+          "word": "minggu",
+          "language": "id",
+          "pos": 6
+        },
+        {
+          "word": "depan,",
+          "language": "id",
+          "pos": 7
+        },
+        {
+          "word": "bisa",
+          "language": "id",
+          "pos": 8
+        },
+        {
+          "word": "bantu",
+          "language": "id",
+          "pos": 9
+        },
+        {
+          "word": "schedule?",
+          "language": "id",
+          "pos": 10
+        }
+      ],
+      "code_switches": [
+        {
+          "from": "id",
+          "to": "en",
+          "at_word_pos": 2,
+          "before": "book",
+          "after": "flight"
+        },
+        {
+          "from": "en",
+          "to": "id",
+          "at_word_pos": 3,
+          "before": "flight",
+          "after": "ke"
+        }
+      ],
+      "language_dominance": {
+        "id": 0.909,
+        "en": 0.091,
+        "ar": 0.0
+      },
+      "switch_count": 2,
+      "unique_languages": [
+        "en",
+        "id"
+      ],
+      "complexity_score": 0.182,
+      "word_count": 11,
+      "is_multilingual": true,
+      "cs_category": "Mostly ID"
+    }
+  },
+  "2128_audio6": {
+    "audio_file": "2128_audio6.wav",
+    "category": "CS Mostly ID",
+    "reference_transcript": "Aku butuh travel umrah simple tapi include Madinah visit",
+    "duration_seconds": 3.6,
+    "language_pair": "id-en",
+    "notes": "Indonesian-English code-switching - Umrah travel planning",
+    "analysis": {
+      "per_word_tags": [
+        {
+          "word": "Aku",
+          "language": "id",
+          "pos": 0
+        },
+        {
+          "word": "butuh",
+          "language": "id",
+          "pos": 1
+        },
+        {
+          "word": "travel",
+          "language": "id",
+          "pos": 2
+        },
+        {
+          "word": "umrah",
+          "language": "id",
+          "pos": 3
+        },
+        {
+          "word": "simple",
+          "language": "id",
+          "pos": 4
+        },
+        {
+          "word": "tapi",
+          "language": "id",
+          "pos": 5
+        },
+        {
+          "word": "include",
+          "language": "en",
+          "pos": 6
+        },
+        {
+          "word": "Madinah",
+          "language": "id",
+          "pos": 7
+        },
+        {
+          "word": "visit",
+          "language": "id",
+          "pos": 8
+        }
+      ],
+      "code_switches": [
+        {
+          "from": "id",
+          "to": "en",
+          "at_word_pos": 5,
+          "before": "tapi",
+          "after": "include"
+        },
+        {
+          "from": "en",
+          "to": "id",
+          "at_word_pos": 6,
+          "before": "include",
+          "after": "Madinah"
+        }
+      ],
+      "language_dominance": {
+        "id": 0.889,
+        "en": 0.111,
+        "ar": 0.0
+      },
+      "switch_count": 2,
+      "unique_languages": [
+        "en",
+        "id"
+      ],
+      "complexity_score": 0.222,
+      "word_count": 9,
+      "is_multilingual": true,
+      "cs_category": "Mostly ID"
+    }
+  },
+  "2128_audio7": {
+    "audio_file": "2128_audio7.wav",
+    "category": "Instruction/Step-Based",
+    "reference_transcript": "How to prepare dokumen umrah dari Indonesia dengan benar",
+    "duration_seconds": 3.5,
+    "language_pair": "id-en",
+    "notes": "Instructions on preparing Umrah documents - Mixed EN-ID",
+    "analysis": {
+      "per_word_tags": [
+        {
+          "word": "How",
+          "language": "en",
+          "pos": 0
+        },
+        {
+          "word": "to",
+          "language": "en",
+          "pos": 1
+        },
+        {
+          "word": "prepare",
+          "language": "id",
+          "pos": 2
+        },
+        {
+          "word": "dokumen",
+          "language": "id",
+          "pos": 3
+        },
+        {
+          "word": "umrah",
+          "language": "id",
+          "pos": 4
+        },
+        {
+          "word": "dari",
+          "language": "id",
+          "pos": 5
+        },
+        {
+          "word": "Indonesia",
+          "language": "id",
+          "pos": 6
+        },
+        {
+          "word": "dengan",
+          "language": "id",
+          "pos": 7
+        },
+        {
+          "word": "benar",
+          "language": "id",
+          "pos": 8
+        }
+      ],
+      "code_switches": [
+        {
+          "from": "en",
+          "to": "id",
+          "at_word_pos": 1,
+          "before": "to",
+          "after": "prepare"
+        }
+      ],
+      "language_dominance": {
+        "id": 0.778,
+        "en": 0.222,
+        "ar": 0.0
+      },
+      "switch_count": 1,
+      "unique_languages": [
+        "en",
+        "id"
+      ],
+      "complexity_score": 0.111,
+      "word_count": 9,
+      "is_multilingual": true,
+      "cs_category": "Mostly ID"
+    }
+  },
+  "2128_audio8": {
+    "audio_file": "2128_audio8.wav",
+    "category": "Information-Seeking",
+    "reference_transcript": "Bagaimana proses visa Saudi untuk umrah dari Indonesia sekarang",
+    "duration_seconds": 3.8,
+    "language_pair": "id",
+    "notes": "Question about Saudi visa process - Indonesian",
+    "analysis": {
+      "per_word_tags": [
+        {
+          "word": "Bagaimana",
+          "language": "id",
+          "pos": 0
+        },
+        {
+          "word": "proses",
+          "language": "id",
+          "pos": 1
+        },
+        {
+          "word": "visa",
+          "language": "id",
+          "pos": 2
+        },
+        {
+          "word": "Saudi",
+          "language": "id",
+          "pos": 3
+        },
+        {
+          "word": "untuk",
+          "language": "id",
+          "pos": 4
+        },
+        {
+          "word": "umrah",
+          "language": "id",
+          "pos": 5
+        },
+        {
+          "word": "dari",
+          "language": "id",
+          "pos": 6
+        },
+        {
+          "word": "Indonesia",
+          "language": "id",
+          "pos": 7
+        },
+        {
+          "word": "sekarang",
+          "language": "id",
+          "pos": 8
+        }
+      ],
+      "code_switches": [],
+      "language_dominance": {
+        "id": 1.0,
+        "en": 0.0,
+        "ar": 0.0
+      },
+      "switch_count": 0,
+      "unique_languages": [
+        "id"
+      ],
+      "complexity_score": 0.0,
+      "word_count": 9,
+      "is_multilingual": false,
+      "cs_category": "Mostly ID"
+    }
+  },
+  "2128_audio9": {
+    "audio_file": "2128_audio9.wav",
+    "category": "Instruction/Step-Based",
+    "reference_transcript": "Guide aku cara pilih hotel di Makkah dekat Haram dengan budget terbatas",
+    "duration_seconds": 4.5,
+    "language_pair": "id",
+    "notes": "Instructions on choosing hotel in Makkah - Indonesian-English",
+    "analysis": {
+      "per_word_tags": [
+        {
+          "word": "Guide",
+          "language": "id",
+          "pos": 0
+        },
+        {
+          "word": "aku",
+          "language": "id",
+          "pos": 1
+        },
+        {
+          "word": "cara",
+          "language": "id",
+          "pos": 2
+        },
+        {
+          "word": "pilih",
+          "language": "id",
+          "pos": 3
+        },
+        {
+          "word": "hotel",
+          "language": "id",
+          "pos": 4
+        },
+        {
+          "word": "di",
+          "language": "id",
+          "pos": 5
+        },
+        {
+          "word": "Makkah",
+          "language": "id",
+          "pos": 6
+        },
+        {
+          "word": "dekat",
+          "language": "id",
+          "pos": 7
+        },
+        {
+          "word": "Haram",
+          "language": "id",
+          "pos": 8
+        },
+        {
+          "word": "dengan",
+          "language": "id",
+          "pos": 9
+        },
+        {
+          "word": "budget",
+          "language": "id",
+          "pos": 10
+        },
+        {
+          "word": "terbatas",
+          "language": "id",
+          "pos": 11
+        }
+      ],
+      "code_switches": [],
+      "language_dominance": {
+        "id": 1.0,
+        "en": 0.0,
+        "ar": 0.0
+      },
+      "switch_count": 0,
+      "unique_languages": [
+        "id"
+      ],
+      "complexity_score": 0.0,
+      "word_count": 12,
+      "is_multilingual": false,
+      "cs_category": "Mostly ID"
+    }
+  }
+}

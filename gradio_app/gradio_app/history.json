@@ -1,0 +1,126 @@
+[
+  {
+    "timestamp": "2026-05-23T01:06:11.795543",
+    "mode": "preserve_code_switching",
+    "input": "How to prepare dokumial omrah dari Indonesia dengan benar-benar",
+    "output": "Untuk persiapan dokumen Umrah dari Indonesia, yang paling utama biasanya paspor yang masa berlakunya masih panjang, lalu ada visa Umrah, dan juga kartu kuning atau sertifikat vaksin meningitis. Jangan lupa juga siapkan foto ukuran paspor sesuai ketentuan ya.",
+    "latency_ms": 109571.90370559692,
+    "metadata": {
+      "audio_duration_sec": 3.52,
+      "language_detected": "id",
+      "mode": "preserve_code_switching"
+    }
+  },
+  {
+    "timestamp": "2026-05-23T01:14:11.327512",
+    "mode": "translation",
+    "input": "Bagaimana proses visa Saudi untuk Umrah dari Indonesia sekarang?",
+    "output": "You're asking about the current process for obtaining a Saudi visa for Umrah if you are traveling from Indonesia. Please tell me if you have any other questions about this.",
+    "latency_ms": 45020.64633369446,
+    "metadata": {
+      "audio_duration_sec": 3.77,
+      "language_detected": "id",
+      "mode": "translation",
+      "target_language": "en"
+    }
+  },
+  {
+    "timestamp": "2026-05-23T01:15:56.031775",
+    "mode": "translation",
+    "input": "Jelaskan Stanley State cara booking flight ke jelda secara online.",
+    "output": "The user is asking for an explanation on how to book a flight from Stanley State to Jeddah online. They would like to know the steps involved in making an online flight reservation for this route.",
+    "latency_ms": 48809.83805656433,
+    "metadata": {
+      "audio_duration_sec": 7.19,
+      "language_detected": "id",
+      "mode": "translation",
+      "target_language": "en"
+    }
+  },
+  {
+    "timestamp": "2026-05-23T01:19:41.511956",
+    "mode": "translation",
+    "input": "Bagaimana proses visa Saudi untuk Umrah dari Indonesia sekarang?",
+    "output": "You're asking about the current process for obtaining a Saudi visa for Umrah if you are traveling from Indonesia. You'd like to know what steps are involved in getting that visa right now.",
+    "latency_ms": 62349.68686103821,
+    "metadata": {
+      "audio_duration_sec": 3.77,
+      "language_detected": "id",
+      "mode": "translation",
+      "target_language": "en"
+    }
+  },
+  {
+    "timestamp": "2026-05-23T01:24:08.887130",
+    "mode": "translation",
+    "input": "Aku mau kamu jelasin how to make kue without oven.",
+    "output": "You can make cakes without an oven by steaming them, which is a very popular method, or by baking them on a stovetop using a pot or pan with a lid, often with a rack inside to elevate the cake tin. Many delicious cakes, like steamed brownies or specific types of sponge cakes, are traditionally prepared this way.",
+    "latency_ms": 81880.53703308105,
+    "metadata": {
+      "audio_duration_sec": 9.54,
+      "language_detected": "id",
+      "mode": "translation",
+      "target_language": "en"
+    }
+  },
+  {
+    "timestamp": "2026-05-23T01:54:00.230111",
+    "mode": "preserve_code_switching",
+    "input": "Can you help aku untuk mengatur transportasi aku dari Jeddah ke Madinah besok?",
+    "output": "Of course, I can help you mengatur itu. Kamu bisa coba pesan tiket Haramain High Speed Railway lewat aplikasinya atau booking private car kalau mau lebih fleksibel.",
+    "latency_ms": 72905.76577186584,
+    "metadata": {
+      "audio_duration_sec": 7.57,
+      "language_detected": "id",
+      "mode": "preserve_code_switching"
+    }
+  },
+  {
+    "timestamp": "2026-05-23T01:59:33.701050",
+    "mode": "normalized_output",
+    "input": "Why is overthinking susah banget to stop?",
+    "output": "Overthinking is difficult to stop because your brain often mistakes repetitive worrying for actual problem-solving. This creates a mental loop where you try to control the future by analyzing every possible scenario.",
+    "latency_ms": 86834.20085906982,
+    "metadata": {
+      "audio_duration_sec": 6.6,
+      "language_detected": "id",
+      "mode": "normalized_output"
+    }
+  },
+  {
+    "timestamp": "2026-05-23T02:04:54.994724",
+    "mode": "normalized_output",
+    "input": "Why is overthinking susah banget to stop?",
+    "output": "Overthinking is susah banget to stop because your brain is trying to protect you by analyzing every possible scenario. It becomes a loop because your mind feels like it needs to find a solution even though it just causes more anxiety.",
+    "latency_ms": 136795.05586624146,
+    "metadata": {
+      "audio_duration_sec": 6.6,
+      "language_detected": "id",
+      "mode": "normalized_output"
+    }
+  },
+  {
+    "timestamp": "2026-05-23T02:08:39.764113",
+    "mode": "normalized_output",
+    "input": "Why is overthinking susah banget to stop?",
+    "output": "Overthinking is difficult to stop because your brain is often stuck in a loop trying to protect you from potential mistakes or threats. It becomes a habit where the more you try to fight the thoughts, the more power you accidentally give them.",
+    "latency_ms": 89240.37742614746,
+    "metadata": {
+      "audio_duration_sec": 6.6,
+      "language_detected": "id",
+      "mode": "normalized_output"
+    }
+  },
+  {
+    "timestamp": "2026-05-23T02:14:02.333616",
+    "mode": "normalized_output",
+    "input": "Why is overthinking susah banget to stop?",
+    "output": "Overthinking is difficult to stop because your brain is essentially trying to protect you by anticipating every possible problem. This creates a repetitive cycle where your mind seeks a sense of control over situations that are actually unpredictable.",
+    "latency_ms": 105894.8266506195,
+    "metadata": {
+      "audio_duration_sec": 6.6,
+      "language_detected": "id",
+      "mode": "normalized_output"
+    }
+  }
+]

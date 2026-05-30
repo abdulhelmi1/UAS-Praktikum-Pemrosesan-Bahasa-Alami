@@ -1,0 +1,138 @@
+[
+  {
+    "timestamp": "2026-05-20T00:37:45.164870",
+    "user_id": "2208107010023",
+    "mode": "normalized_output",
+    "input": "Jelaskan Stanley State cara booking flight ke jelda secara online.",
+    "output": "Mohon maaf, \"Stanley State\" sepertinya bukan nama bandara atau lokasi yang dikenal untuk pemesanan penerbangan. Untuk membantu Anda, bisakah Anda memberikan nama kota atau bandara keberangkatan yang spesifik, serta kota tujuan Jeddah?",
+    "latency_ms": 87830.49321174622,
+    "metadata": {
+      "audio_duration_sec": 7.19,
+      "language_detected": "id",
+      "mode": "normalized_output"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T00:42:21.677198",
+    "user_id": "2208107010023",
+    "mode": "preserve_code_switching",
+    "input": "Jelaskan Stanley State cara booking flight ke jelda secara online.",
+    "output": "",
+    "latency_ms": 66623.62551689148,
+    "metadata": {
+      "audio_duration_sec": 7.19,
+      "language_detected": "id",
+      "mode": "preserve_code_switching"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T00:49:03.757959",
+    "mode": "preserve_code_switching",
+    "input": "Jelaskan Stanley State cara booking flight ke jelda secara online.",
+    "output": "Oke, untuk booking flight online dari Stanley State ke Jeddah, pertama kamu bisa buka website airline atau travel agent seperti Skyscanner atau Traveloka. Lalu, masukkan origin Stanley State dan destination-nya Jeddah, pilih tanggal keberangkatan, dan cari penerbangan yang sesuai.",
+    "latency_ms": 50338.63186836243,
+    "metadata": {
+      "audio_duration_sec": 7.19,
+      "language_detected": "id",
+      "mode": "preserve_code_switching"
+    }
+  },
+  {
+    "timestamp": "2026-05-21T15:17:49.857933",
+    "mode": "preserve_code_switching",
+    "input": "Aku mau move flight kejendah minggu depan bisa bantu schedule?",
+    "output": "Tentu, saya bisa bantu untuk schedule ulang flight kamu ke Jeddah minggu depan. Bisa tolong kasih tahu current flight details kamu atau tanggal spesifik yang kamu mau?",
+    "latency_ms": 60124.18818473816,
+    "metadata": {
+      "audio_duration_sec": 4.03,
+      "language_detected": "id",
+      "mode": "preserve_code_switching"
+    }
+  },
+  {
+    "timestamp": "2026-05-21T15:21:11.128737",
+    "mode": "preserve_code_switching",
+    "input": "Aku mau move flight kejendah minggu depan bisa bantu schedule?",
+    "output": "Tentu, saya bisa bantu",
+    "latency_ms": 67584.67936515808,
+    "metadata": {
+      "audio_duration_sec": 4.03,
+      "language_detected": "id",
+      "mode": "preserve_code_switching"
+    }
+  },
+  {
+    "timestamp": "2026-05-21T15:27:04.971512",
+    "mode": "preserve_code_switching",
+    "input": "Aku butuh travel pun rasin jauh, tapi ikut menyefisit.",
+    "output": "Oh, kamu butuh travel yang jarak",
+    "latency_ms": 90433.66956710815,
+    "metadata": {
+      "audio_duration_sec": 3.6,
+      "language_detected": "id",
+      "mode": "preserve_code_switching"
+    }
+  },
+  {
+    "timestamp": "2026-05-21T15:30:25.318336",
+    "mode": "translation",
+    "input": "Explain step-by-step cara apply visa Saudi dengan benar.",
+    "output": "You're asking for a step-",
+    "latency_ms": 86843.0404663086,
+    "metadata": {
+      "audio_duration_sec": 3.69,
+      "language_detected": "id",
+      "mode": "translation",
+      "target_language": "en"
+    }
+  },
+  {
+    "timestamp": "2026-05-28T15:21:31.268294",
+    "mode": "preserve_code_switching",
+    "input": "Hey AI, can you explain how to make cake without oven, soalnya aku cuma punya rice cooker.",
+    "output": "You can definitely make cake using your rice cooker, caranya tinggal olesi dulu pancinya dengan mentega biar tidak lengket. Just pour your batter inside and press the cook button, terus jangan lupa cek kematangannya pakai tusuk gigi ya.",
+    "latency_ms": 168659.5561504364,
+    "metadata": {
+      "audio_duration_sec": 8.7,
+      "language_detected": "id",
+      "mode": "preserve_code_switching"
+    }
+  },
+  {
+    "timestamp": "2026-05-28T15:31:39.250439",
+    "mode": "preserve_code_switching",
+    "input": "Hey AI, can you explain how to make cake without oven? Soalnya, aku cuma punya rest cooker.",
+    "output": "You can definitely use your rice cooker to bake a cake, so just grease the bowl first supaya tidak lengket. After that, pour the batter and press the cook button, terus tunggu sampai matang.",
+    "latency_ms": 83136.99293136597,
+    "metadata": {
+      "audio_duration_sec": 7.74,
+      "language_detected": "id",
+      "mode": "preserve_code_switching"
+    }
+  },
+  {
+    "timestamp": "2026-05-28T15:38:36.973947",
+    "mode": "translation",
+    "input": "Hey AI, can you explain how to make cake without oven? Soalnya, aku cuma punya rest cooker.",
+    "output": "You can easily make a cake in your rice cooker by first greasing the inner pot with butter or oil to prevent sticking. Once you pour in your batter, just use the regular rice cooking mode and you might need to run the cycle twice to ensure the center is fully cooked.",
+    "latency_ms": 71808.69674682617,
+    "metadata": {
+      "audio_duration_sec": 7.74,
+      "language_detected": "id",
+      "mode": "translation",
+      "target_language": "en"
+    }
+  },
+  {
+    "timestamp": "2026-05-28T15:48:25.770871",
+    "mode": "normalized_output",
+    "input": "Hey AI, can you explain how to make cake without oven? Soalnya, aku cuma punya rest cooker.",
+    "output": "You can easily make a cake using your rice cooker by first greasing the inner pot with some butter or oil. Just pour your batter inside and press the cook button, though you might need to restart the cycle if it switches to the warm setting too quickly.",
+    "latency_ms": 64939.62645530701,
+    "metadata": {
+      "audio_duration_sec": 7.74,
+      "language_detected": "id",
+      "mode": "normalized_output"
+    }
+  }
+]

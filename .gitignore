@@ -1,0 +1,82 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Models and large files
+models/
+*.pth
+*.bin
+*.ggml
+*.pb
+*.onnx
+whisper.cpp/
+
+# Audio files and temp data
+*.wav
+*.mp3
+*.m4a
+app/temp_audio/
+app/output_audio/
+app/temp/
+
+# Logs and results
+*.log
+logs/
+data/logs/
+*_results.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Cache
+.cache/
+*.cache
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project specific
+data/corpus/audio/*.wav
+*.pyc
+.pytest_cache/
